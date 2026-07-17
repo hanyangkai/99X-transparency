@@ -8,6 +8,8 @@ This document defines what 99X publishes for transparency and what stays closed.
 |---------|----------|
 | Product narrative | Perps, Spot, Prediction, DeFi, iOS/Web |
 | Architecture principles | Event bus topics *names* at cmd/evt level, golden rules |
+| **Deployed contract addresses** | Mainnet / L2 vaults, token, Safe — explorer links |
+| Audit honesty | Firm audit status (including “not yet”) |
 | Security principles | EIP-712, pre-trade risk, double-entry, no raw key storage in clients |
 | Legal summaries | Risk disclosure, listing standards (non-operational) |
 | External links | Production site, App Store |

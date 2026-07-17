@@ -37,6 +37,8 @@ See **[PUBLIC-VS-PRIVATE.md](PUBLIC-VS-PRIVATE.md)**.
 |-----|-------------|
 | [architecture/OVERVIEW.md](architecture/OVERVIEW.md) | Stack & order/deposit/withdraw flows (public level) |
 | [architecture/GOLDEN-RULES.md](architecture/GOLDEN-RULES.md) | Non-negotiable trading invariants |
+| [contracts/DEPLOYMENTS.md](contracts/DEPLOYMENTS.md) | **Deployed mainnet addresses** + explorer links |
+| [contracts/AUDIT-STATUS.md](contracts/AUDIT-STATUS.md) | Honest audit status (firm audit pending) |
 | [product/OVERVIEW.md](product/OVERVIEW.md) | Products & client surfaces |
 | [security/PRINCIPLES.md](security/PRINCIPLES.md) | Auth, ledger, risk, audit posture |
 | [legal/RISK-DISCLOSURE.md](legal/RISK-DISCLOSURE.md) | Trading risk summary |
